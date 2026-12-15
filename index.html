@@ -73,8 +73,10 @@ button,[role=button]{min-height:40px}
 <div id="lb" class="ov" style="bottom:8px;left:8px;right:8px;display:none"></div></div><aside id="R"></aside></main>
 <footer><button class="pri" onclick="SAVE()">ذخیره طرح</button><button onclick="UN()">بازگشت</button><button id="mb" onclick="M('b')">مقایسه قبل/بعد</button><button id="mc" onclick="M('c')">مقایسه سنگ‌ها</button><button onclick="PNG()">رندر تصویر</button><button onclick="inv()">پیش‌فاکتور / PDF</button><button onclick="DES()">طرح‌های من</button><button onclick="SEND()">ارسال برای کارخانه</button><small style="color:var(--mu)">چرخش: درگ · جابه‌جایی: Shift+درگ یا WASD · زوم: چرخ ماوس</small></footer>
 <div class="mo" id="mo"><div class="bx" id="bx"></div></div><div id="tt"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script>window.THREE||document.write('<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"><\/script>')</script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/OBJLoader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script><script>window.THREE&&["OBJLoader","STLLoader","GLTFLoader"].forEach(function(n){THREE[n]||document.write('<script src="https://unpkg.com/three@0.128.0/examples/js/loaders/'+n+'.js"><\/script>')})</script>
+<script src="./vendor/three.min.js"></script>
+<script src="./vendor/OBJLoader.js"></script>
+<script src="./vendor/STLLoader.js"></script>
+<script src="./vendor/GLTFLoader.js"></script>
 <script id="sfd-core-quality">
 (function(){
   var Qs={1:1,2:2,3:3.2,4:4.5}, k='2';
