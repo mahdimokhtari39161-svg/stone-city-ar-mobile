@@ -4,12 +4,13 @@
   "private": true,
   "description": "Mobile Android wrapper for Stone City AR",
   "scripts": {
-    "build:web": "mkdir -p www && cp index.html manifest.webmanifest sw.js www/ && mkdir -p www/icons && cp icons/stonecity.svg www/icons/",
+    "build:web": "mkdir -p www/vendor && cp index.html manifest.webmanifest sw.js www/ && mkdir -p www/icons && cp icons/stonecity.svg www/icons/ && cp node_modules/three/build/three.min.js www/vendor/three.min.js && cp node_modules/three/examples/js/loaders/OBJLoader.js node_modules/three/examples/js/loaders/STLLoader.js node_modules/three/examples/js/loaders/GLTFLoader.js www/vendor/",
     "cap:sync": "npx cap sync android"
   },
   "dependencies": {
     "@capacitor/android": "^8.6.0",
-    "@capacitor/core": "^8.6.0"
+    "@capacitor/core": "^8.6.0",
+    "three": "0.128.0"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.6.0"
