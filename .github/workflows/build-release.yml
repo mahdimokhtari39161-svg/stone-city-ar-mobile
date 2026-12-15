@@ -6,6 +6,11 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/build-release.yml'
+      - 'package.json'
+      - 'index.html'
+      - 'manifest.webmanifest'
+      - 'sw.js'
+      - 'icons/**'
 
 permissions:
   contents: read
