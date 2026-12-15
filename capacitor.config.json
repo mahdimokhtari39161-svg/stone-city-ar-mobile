@@ -1,0 +1,11 @@
+{
+  "appId": "com.stonecity.ar.mobile",
+  "appName": "Stone City AR Mobile",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f3f0ea"
+  }
+}
