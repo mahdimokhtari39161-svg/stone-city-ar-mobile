@@ -56,11 +56,6 @@ jobs:
               <foreground android:drawable="@drawable/ic_launcher_foreground"/>
           </adaptive-icon>
           XML
-          cat > "$RES/values/ic_launcher_colors.xml" <<'XML'
-          <resources>
-              <color name="ic_launcher_background">#E8D2AE</color>
-          </resources>
-          XML
       - name: Sync Android project
         run: npx cap sync android
       - name: Set Bazaar update version
