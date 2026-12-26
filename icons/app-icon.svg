@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#b9dce6"/><stop offset="1" stop-color="#f6dfbd"/></linearGradient>
+ <linearGradient id="stone" x2="1" y2="1"><stop stop-color="#f8e6c8"/><stop offset="1" stop-color="#cba77b"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#355a60"/><stop offset="1" stop-color="#132f35"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffd27a"/><stop offset="1" stop-color="#e99a42"/></linearGradient>
+ <clipPath id="round"><rect width="512" height="512" rx="112"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+ <rect width="512" height="512" fill="url(#bg)"/>
+ <circle cx="390" cy="112" r="52" fill="url(#sun)" opacity=".96"/>
+ <path d="M0 390 Q130 340 240 390 T512 365 V512 H0Z" fill="#82947a"/>
+ <path d="M55 218 L224 116 L430 184 V438 H55Z" fill="#203c3d"/>
+ <path d="M72 226 L232 135 L412 194 V428 H72Z" fill="url(#stone)"/>
+ <path d="M72 226 L232 135 L232 428 H72Z" fill="#e8d2ae"/>
+ <path d="M232 135 L412 194 V428 H232Z" fill="#d2b58b"/>
+ <path d="M232 135 L412 194 L412 226 L232 171Z" fill="#fff0d6"/>
+ <path d="M104 250 L209 191 V323 L104 371Z" fill="url(#glass)" stroke="#f8e6c8" stroke-width="10"/>
+ <path d="M252 207 L381 248 V344 L252 306Z" fill="url(#glass)" stroke="#f8e6c8" stroke-width="10"/>
+ <path d="M252 327 L381 366 V428 H252Z" fill="#1e3c3e"/>
+ <path d="M285 345 L348 364 V428 H285Z" fill="#9a6844"/>
+ <path d="M302 356 L302 428 M335 361 L335 428" stroke="#d7a977" stroke-width="5"/>
+ <path d="M55 218 L224 116 L430 184 L412 205 L230 151 L72 242Z" fill="#18383a"/>
+ <path d="M55 218 L224 116 L430 184" fill="none" stroke="#f7e6c8" stroke-width="12" stroke-linejoin="round"/>
+ <path d="M94 391 H430" stroke="#f8e7c9" stroke-width="15"/>
+ <path d="M80 420 H446" stroke="#e5c69b" stroke-width="12"/>
+ <path d="M0 448 Q150 420 270 448 T512 440 V512 H0Z" fill="#354f42"/>
+ <path d="M35 450 Q58 399 83 450 M395 450 Q420 390 448 450" fill="#55765a"/>
+ <circle cx="63" cy="414" r="22" fill="#55765a"/><circle cx="427" cy="407" r="25" fill="#55765a"/>
+ <path d="M0 480 H512" stroke="#d9b68a" stroke-width="8" opacity=".8"/>
+</g></svg>
