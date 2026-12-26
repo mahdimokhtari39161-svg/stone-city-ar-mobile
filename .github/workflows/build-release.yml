@@ -66,20 +66,10 @@ jobs:
       - name: Set Bazaar update version
         working-directory: android
         run: |
-          python - <<'PY'
-          from pathlib import Path
-          import re
-          p = Path("app/build.gradle")
-          s = p.read_text()
-          s, n1 = re.subn(r'versionCode\\s+\\d+', 'versionCode 2', s, count=1)
-          s, n2 = re.subn(r'versionName\\s+"[^"]+"', 'versionName "1.0.1"', s, count=1)
-          if n1 != 1:
-              raise SystemExit("Could not safely set Android versionCode")
-          if n2 == 0:
-              print("versionName unchanged; versionCode set to 2")
-          p.write_text(s)
-          PY
-          grep -n "versionCode\\|versionName" app/build.gradle
+          sed -i -E 's/versionCode[[:space:]]+[0-9]+/versionCode 2/' app/build.gradle
+          sed -i -E 's/versionName[[:space:]]+"[^"]+"/versionName "1.0.1"/' app/build.gradle
+          grep -nE 'versionCode|versionName' app/build.gradle
+          grep -q 'versionCode 2' app/build.gradle
       - name: Prepare signing key
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
